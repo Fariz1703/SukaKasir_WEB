@@ -1,0 +1,31 @@
+.search-item.container {
+  box-sizing: border-box;
+  box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+.search-item-field {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text-secondary);
+  border-radius: 1rem;
+  box-shadow: inset 0 2px 4px rgba(19, 27, 46, 0.1);
+}
+
+.search-item-field img {
+  display: block;
+  flex-shrink: 0;
+}
+
+.search-item-field input {
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--type-body-sm-size);
+  color: inherit;
+}

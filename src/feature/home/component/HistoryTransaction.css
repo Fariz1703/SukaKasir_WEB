@@ -1,0 +1,54 @@
+.container.history-transaction{
+    box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+
+.type-body-sm.open-history{
+    color: var(--color-info);
+    font-weight: var(--font-semibold);
+}
+
+.type-body.title{
+    font-weight: var(--font-semibold);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text-secondary);
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: var(--type-label-size);
+  font-weight: var(--font-semibold);
+  letter-spacing: var(--type-label-tracking);
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 0.75rem 1rem;
+  font-size: var(--type-body-size);
+}
+
+.table tbody tr:hover {
+  background-color: var(--color-surface-dim);
+}
+
+.table .right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.table .id {
+  font-weight: var(--font-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.gap.history-transaction{
+    height: 1rem;
+}

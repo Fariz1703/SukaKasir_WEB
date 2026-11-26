@@ -1,0 +1,28 @@
+.type-body-sm.info-widget{
+    color: var(--color-text-secondary);
+}
+
+.container.info-widget{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+.row.info-widget{
+    display: flex;
+    align-items: flex-start; 
+    justify-content: space-between;
+}
+
+.gap.info-widget{
+    height: 1rem;
+}
+
+.type-display.info-widget-green{
+    color: var(--color-info-text);
+}
+.type-display.info-widget-red{
+    color: var(--color-critical-text);
+}

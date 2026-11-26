@@ -1,0 +1,26 @@
+.container.selling-graph{
+        box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+.type-body.title{
+    font-weight: var(--font-semibold);
+}
+
+.container.graph{
+    background-color: var(--color-surface-subtle);
+    border-radius: 12px;
+}
+
+.type-body-sm.semibold{
+    font-weight: var(--font-semibold);
+    color: var(--color-primary);
+
+}
+
+.spacer{
+    height: 1rem;
+}
+
+.spacer-half{
+    height: 0.5rem;
+}

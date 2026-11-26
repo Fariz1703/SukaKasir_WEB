@@ -1,0 +1,33 @@
+.container.mode {
+    background-color: var(--color-surface-dim);
+    width: fit-content;
+    padding: 0.25rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+
+.mode {
+    color: var(--color-text-secondary);
+    padding: 0.5rem;
+    border-radius: 0.75rem;
+    appearance: none;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+.mode.is-activate {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.icon{
+    color: var(--color-text-secondary);
+}
+
+.icon.is-activate{
+    color: white;
+}

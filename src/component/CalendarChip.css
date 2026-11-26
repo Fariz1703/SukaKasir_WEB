@@ -1,0 +1,10 @@
+.container.calendar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  border-radius: 100px;
+  background-color: var(--color-surface-subtle);
+  padding: 0.5rem 0.75rem;
+  
+}

@@ -1,0 +1,73 @@
+.container.item-widget {
+    box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+.product-card {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.stock-info {
+    align-self: flex-end;
+    background-color: var(--color-second-container);
+    color: var(--color-success-text);
+    padding: 0.125rem 0.5rem;
+    border-radius: 99px;
+    width: fit-content;
+    white-space: nowrap;
+}
+
+.product-display {
+    background-color: var(--color-surface-subtle);
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 0.75rem;
+}
+
+.type-product {
+    color: var(--color-text-secondary);
+    padding-top: 0.5rem;
+}
+
+.product-name {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+}
+
+.price {
+    color: var(--color-primary);
+}
+
+.add-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background-color: var(--color-primary);
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.add-button:active {
+  background-color: var(--color-primary-activate);
+}
+
+button {
+  padding: 0;
+  border: none;
+  background: transparent;
+}

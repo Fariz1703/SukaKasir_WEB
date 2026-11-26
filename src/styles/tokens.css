@@ -1,0 +1,108 @@
+:root {
+  /* Color */
+  --color-primary: #0F766E;
+  --color-secondary: #006C49;
+  --color-primary-border: #9CF2E8;
+  --color-primary-hover: #005C55;
+  --color-primary-activate: #006A63;
+  --color-primary-surface: #A3FAEF;
+  --color-second-container: #6CF8BB;
+  --color-background: #faf8ff;
+  --color-surface: #ffffff;
+  --color-surface-dim: #d2d9f4;
+  --color-surface-subtle: #eaedff;
+  --color-text-primary: #131b2e;
+  --color-text-secondary: #3e4947;
+  --color-text-muted: #6e7977;
+  --color-text-disabled: #bdc9c6;
+  --color-success: #006c49;
+  --color-success-surface: rgba(108, 248, 187, 0.4);
+  --color-success-text: #0c714d;
+
+  --color-warning: #734700;
+  --color-warning-surface: #ffddb8;
+  --color-warning-text: #2a1700;
+
+  --color-critical: #ba1a1a;
+  --color-critical-surface: #ffdad6;
+  --color-critical-text: #93000a;
+
+  --color-info: #0f766e;
+  --color-info-surface: #dae2fc;
+  --color-info-text: #0f766e;
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  /* ---------- Font weight ---------- */
+  --font-regular: 400;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+
+  /* ---------- Display ---------- */
+  --type-display-size: 2rem;
+  /* 32px */
+  --type-display-line: 2.5rem;
+  /* 40px */
+  --type-display-weight: var(--font-semibold);
+  --type-display-tracking: -0.025em;
+
+  /* ---------- H1 ---------- */
+  --type-h1-size: 1.5rem;
+  /* 24px */
+  --type-h1-line: 2rem;
+  /* 32px */
+  --type-h1-weight: var(--font-bold);
+  --type-h1-tracking: -0.02em;
+
+  /* ---------- H2 ---------- */
+  --type-h2-size: 1.25rem;
+  /* 20px */
+  --type-h2-line: 1.75rem;
+  /* 28px */
+  --type-h2-weight: var(--font-bold);
+  --type-h2-tracking: -0.015em;
+
+  /* ---------- H3 ---------- */
+  --type-h3-size: 1.125rem;
+  /* 18px */
+  --type-h3-line: 1.5rem;
+  /* 24px */
+  --type-h3-weight: var(--font-semibold);
+  --type-h3-tracking: -0.01em;
+
+  /* ---------- H4 / Button LG ---------- */
+  --type-h4-size: 1rem;
+  /* 16px */
+  --type-h4-line: 1.5rem;
+  /* 24px */
+  --type-h4-weight: var(--font-semibold);
+
+  /* ---------- Body ---------- */
+  --type-body-size: 0.875rem;
+  /* 14px */
+  --type-body-line: 1.25rem;
+  /* 20px */
+  --type-body-sm-size: 0.75rem;
+  /* 12px */
+  --type-body-sm-line: 1rem;
+  /* 16px */
+  --type-body-weight: var(--font-regular);
+
+  /* ---------- Label & caption ---------- */
+  --type-label-size: 0.75rem;
+  /* 12px */
+  --type-caption-size: 0.6875rem;
+  /* 11px */
+  --type-label-weight: var(--font-semibold);
+  --type-label-tracking: 0.04em;
+
+  /* ---------- Mono ---------- */
+  --type-mono-size: 0.75rem;
+  /* 12px */
+  --type-mono-line: 1rem;
+  /* 16px */
+  --type-mono-weight: var(--font-semibold);
+
+
+}

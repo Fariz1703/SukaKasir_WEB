@@ -1,0 +1,106 @@
+@import "./tokens.css";
+@import "./typography.css";
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  font-size: var(--font-body-sans);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.container {
+  background-color: var(--color-surface);
+  padding: 1rem;
+  border-radius: 16px;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+.background {
+  background-color: var(--color-background);
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-direction: row;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background-color: var(--status-surface);
+  color: var(--status-text);
+}
+
+.status-badge svg {
+  flex-shrink: 0;
+  color: var(--status-base);
+}
+
+.status-badge.status-success {
+  --status-base: var(--color-success);
+  --status-surface: var(--color-success-surface);
+  --status-text: var(--color-success-text);
+}
+
+.status-badge.status-warning {
+  --status-base: var(--color-warning);
+  --status-surface: var(--color-warning-surface);
+  --status-text: var(--color-warning-text);
+}
+
+.status-badge.status-critical {
+  --status-base: var(--color-critical);
+  --status-surface: var(--color-critical-surface);
+  --status-text: var(--color-critical-text);
+}
+
+.status-badge.status-info {
+  --status-base: var(--color-info);
+  --status-surface: var(--color-info-surface);
+  --status-text: var(--color-info-text);
+}
+
+.padding {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  row-gap: 1rem;
+}
+
+.divider {
+  border: none;                             
+  border-top: 1px solid var(--color-info-surface);
+  margin: 0;
+}
+
+.box-shadow{
+  box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}
+
+.spacer {
+  flex: 1;
+}

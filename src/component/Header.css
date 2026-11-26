@@ -1,0 +1,6 @@
+.topbox{
+    padding: 1rem;
+    width: 100%;
+    background-color: var(--color-background);
+    box-shadow: 0 2px 4px rgba(19, 27, 46, 0.06);
+}

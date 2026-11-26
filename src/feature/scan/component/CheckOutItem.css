@@ -1,0 +1,53 @@
+.background.check-out-item {
+    padding: 0.75rem;
+    border-radius: 12px;
+}
+
+.row.button-item-row {
+    gap: 0;
+}
+
+.add-button-item,
+.sub-button-item {
+    font-size: var(--type-body-sm-size);
+    background-color: var(--color-surface-subtle);
+    padding: 0.5rem 0.5rem;
+    line-height: 1rem;
+}
+
+.add-button-item {
+    border-top-right-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+}
+
+.sub-button-item {
+    border-top-left-radius: 0.75rem;
+    border-bottom-left-radius: 0.75rem;
+}
+
+.add-button-item:hover,
+.sub-button-item:hover {
+    background-color: var(--color-info-surface);
+}
+
+.add-button-item:active,
+.sub-button-item:active {
+    background-color: white;
+}
+
+
+.number {
+    color: var(--color-text-primary);
+    background-color: var(--color-surface-subtle);
+    padding: 0.5rem 0.5rem;
+    line-height: 1rem;
+}
+
+.total {
+    color: var(--color-info-text);
+
+}
+
+.padder {
+    height: 1rem;
+}

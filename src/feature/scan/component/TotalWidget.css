@@ -1,0 +1,13 @@
+.background.total-widget{
+    background-color:var(--color-surface-subtle) ;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.grand-total{
+    color: var(--color-info-text);
+}
+
+.row.grand-total-text{
+    align-items: end;
+}
