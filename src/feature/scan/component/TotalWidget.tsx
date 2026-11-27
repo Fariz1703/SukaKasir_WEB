@@ -1,18 +1,24 @@
 import "./TotalWidget.css"
+import { formatRupiah } from "../../../utils/FormatRupiah"
 
-function TotalWidget(){
+interface TotalWidgetPromps{
+    totalItem:number
+    totalPrice:number
+}
+
+function TotalWidget({totalItem,totalPrice}:TotalWidgetPromps){
     return(
         <div className="background total-widget">
             <div className="row">
-                <div className="type-body">Total 6 Item</div>
+                <div className="type-body">Total {totalItem} Item</div>
                 <div className="spacer"></div>
-                <div className="type-body-sm type-mono">Rp 158.000</div>
+                <div className="type-body-sm type-mono">{formatRupiah(totalPrice)}</div>
             </div>
             <div className="divider"></div>
             <div className="row grand-total-text">
                 <div className="type-body-sm">Total Tagihan</div>
                 <div className="spacer"></div>
-                <div className="type-display grand-total">Rp 125.000</div>
+                <div className="type-display grand-total">{formatRupiah(totalPrice)}</div>
             </div>
         </div>
     )

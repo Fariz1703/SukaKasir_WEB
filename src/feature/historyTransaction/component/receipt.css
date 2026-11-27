@@ -1,0 +1,32 @@
+.receipt-container{
+    color: var(--color-surface-subtle);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.receipt-preview {
+    --unit: 48px;
+    --nota-width: calc(var(--unit) * 8);
+    box-sizing: border-box;
+    width: var(--nota-width);
+    flex: none;
+    height: auto; 
+    padding: 12px;
+    background: #fff;
+    color: #000;
+    font-size: 12px;
+}
+
+.divider-dashed {
+    border: none;
+    border-top: 1px dashed #000;
+    width: 100%;
+    height: 0;
+}
+
+.divider-dashed-secondary {
+    border: none;
+    border-top: 1px dashed #b6b6b6;
+    width: 100%;
+    height: 0;
+}

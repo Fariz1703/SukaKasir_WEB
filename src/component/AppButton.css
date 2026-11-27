@@ -1,0 +1,68 @@
+.appButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background-color: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  width: 100%;
+}
+
+.appButton:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.appButton:active {
+  background-color: var(--color-primary-activate);
+}
+
+.appButton--netral {
+  background-color:white;
+  color: var(--color-text-primary)
+}
+
+.appButton--netral:hover {
+  background-color: var(--color-primary);
+}
+
+.appButton--netral:active {
+  background-color: white;
+}
+
+.appButton--info {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text-secondary);
+}
+
+.appButton--info:hover {
+  background-color: var(--color-surface-subtle);
+  opacity: 0.5;
+}
+
+.appButton--info:active {
+  background-color: var(--color-surface-subtle);
+}
+
+.appButton--critical {
+  background-color: var(--color-critical-surface);
+  color: var(--color-critical);
+}
+
+.appButton--critical:hover {
+  background-color: var(--color-critical-surface);
+  opacity: 0.5;
+}
+
+.appButton--critical:active {
+  background-color: var(--color-critical-surface);
+}
+
+button {
+  padding: 0;
+  border: none;
+  background: transparent;
+}

@@ -4,11 +4,17 @@
   gap: 1rem;
 }
 
-.backround .scan-page{
+.background.scan-page{
     width: 100%;
 }
 
 
 .row.scan-page{
     align-items: start;
+    width: 100%;
+}
+
+.scan-products {
+    flex: 1;
+    min-width: 0; /* supaya grid tidak memaksa kolom melebar */
 }
