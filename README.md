@@ -1,32 +1,75 @@
-# React + TypeScript + Vite
+# SukaKasir Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+SukaKasir is a web-based cashier application designed to help small businesses manage sales transactions, products, inventory, and transaction records through a centralized interface.
 
-Currently, two official plugins are available:
+> **Work in Progress:** This project is under active development. The Scan page currently uses dummy data. The Home and History Transaction pages are planned and will be developed next. The frontend has not yet been integrated with the backend API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Related Repository
 
-## React Compiler
+The backend for this project is being developed separately:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [SukaKasir Backend](https://github.com/Fariz1703/SukaKasir_backend)
 
-## Expanding the Oxlint configuration
+The frontend is intended to consume the backend API as integration work progresses.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Current Status
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+- [x] Scan page UI with dummy data
+- [ ] Home page
+- [ ] History Transaction page
+- [ ] Backend API integration
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The checklist reflects the current development status and may change as the project progresses.
+
+## Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Recharts
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Fariz1703/SukaKasir_WEB.git
+   cd SukaKasir_WEB
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open the local URL printed by Vite in your terminal.
+
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Type-check and build the application |
+| `npm run lint` | Run Oxlint |
+| `npm run preview` | Preview the production build locally |
+
+## Project Structure
+
+The source code is organized under `src/`. The application entry point and page components are being developed as the project evolves.
+
+## Notes
+
+This repository currently focuses on frontend development. API-backed behavior, data persistence, and end-to-end cashier workflows are not available until backend integration is implemented.
