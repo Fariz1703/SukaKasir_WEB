@@ -16,5 +16,5 @@
 
 .scan-products {
     flex: 1;
-    min-width: 0; /* supaya grid tidak memaksa kolom melebar */
+    min-width: 0;
 }
