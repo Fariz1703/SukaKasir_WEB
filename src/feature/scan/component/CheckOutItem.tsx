@@ -11,7 +11,12 @@ interface CheckOutItemPromps{
 
 }
 
-function CheckOutItem({cartItem,plusFunction,minusFunction,deleteFunction}:CheckOutItemPromps) {
+function CheckOutItem({
+    cartItem,
+    plusFunction,
+    minusFunction,
+    deleteFunction
+}:CheckOutItemPromps) {
     return (
         <div className="background check-out-item">
             <div className="row">

@@ -8,7 +8,9 @@ type Props = {
     items: Item[];
 };
 
-function HistoryTransaction({ items }: Props) {
+function HistoryTransaction({ 
+    items 
+}: Props) {
     return (
         <div className="container history-transaction">
             <div className="row">

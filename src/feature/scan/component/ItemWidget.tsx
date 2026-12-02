@@ -13,12 +13,16 @@ interface ItemWidgetProps {
 }
 
 
-function ItemWidget({ mode, product,addItem }: ItemWidgetProps) {
+function ItemWidget({ 
+    mode, 
+    product,
+    addItem 
+}: ItemWidgetProps) {
     return (
         <div className="container item-widget">
             <div className="product-card">
                 <div className="stock-info type-label">
-                    Stock: {product.id}
+                    Stock: {product.stock}
                 </div>
                 <div className="type-body-sm">
                     SKU - {product.sku}
@@ -27,7 +31,7 @@ function ItemWidget({ mode, product,addItem }: ItemWidgetProps) {
                     <img src={product.image_url} alt="" />
                 </div>
                 <div className="type-body-sm type-product">
-                    {product.category_id}
+                    {product.category_name}
                 </div>
                 <div className="type-h3 product-name" title={product.name}>
                     {product.name}

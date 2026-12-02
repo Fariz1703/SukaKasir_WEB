@@ -7,7 +7,10 @@ type StatusBadgeProps = {
   app?: string;
 };
 
-function StatusBadge({children,app="succes"}:StatusBadgeProps){
+function StatusBadge({
+    children,
+    app="succes"
+}:StatusBadgeProps){
     const className = `status-badge ${app} type-body-sm`
     return (
         <div className={className}>

@@ -34,6 +34,7 @@
   --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
 
   /* ---------- Font weight ---------- */
+  --font-thin: 200;
   --font-regular: 400;
   --font-semibold: 600;
   --font-bold: 700;

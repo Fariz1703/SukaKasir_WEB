@@ -1,0 +1,40 @@
+.sidebar {
+  position: sticky; 
+  top: 0;
+  height: 100vh;
+  flex-shrink: 0;
+  transition: width 0.3s ease;
+}
+
+.sidebar.open { width: 220px; }
+.sidebar.closed { width: 60px; }
+
+.sidebar.background{
+    background-color: white;
+}
+
+.sideButton{
+    display: flex;
+    width: 100%;
+    border-radius: 12px;
+    padding: 8px;
+    align-items: center;
+    box-sizing: border-box;  
+}
+
+.sideButton.openpage{
+    background-color: white;
+    color: var(--color-text-muted);
+}
+
+.sideButton.closedpage{
+    background-color: var(--color-primary);
+    color: white;
+}
+
+/* .sideButton.open{
+} */
+
+.sideButton.closed{
+   width: fit-content;
+}

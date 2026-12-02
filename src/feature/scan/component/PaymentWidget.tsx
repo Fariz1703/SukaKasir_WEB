@@ -10,7 +10,12 @@ interface PaymentPromps {
 }
 
 
-function Payment({ paymentReceive, changePayment, addPaymentReceive, exactPayment }: PaymentPromps) {
+function Payment({ 
+    paymentReceive, 
+    changePayment, 
+    addPaymentReceive, 
+    exactPayment 
+}: PaymentPromps) {
     return (
         <div className="background payment">
             <div className="type-body-sm">
@@ -19,50 +24,50 @@ function Payment({ paymentReceive, changePayment, addPaymentReceive, exactPaymen
             <div className="padding micro"></div>
             <div className="row">
                 <AppButton
-                    children={"+ 1.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(1000)}></AppButton>
+                    children={"+ 1.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(1000)}></AppButton>
                 <AppButton
-                    children={"+ 2.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(2000)}></AppButton>
+                    children={"+ 2.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(2000)}></AppButton>
                 <AppButton
-                    children={"+ 5.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(5000)}></AppButton>
+                    children={"+ 5.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(5000)}></AppButton>
             </div>
             <div className="padding micro"></div>
             <div className="row">
                 <AppButton
-                    children={"+ 10.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(10000)}></AppButton>
+                    children={"+ 10.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(10000)}></AppButton>
                 <AppButton
-                    children={"+ 20.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(20000)}></AppButton>
+                    children={"+ 20.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(20000)}></AppButton>
                 <AppButton
-                    children={"+ 50.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(50000)}></AppButton>
+                    children={"+ 50.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(50000)}></AppButton>
             </div>
             <div className="padding micro"></div>
             <div className="row">
                 <AppButton
-                    children={"+ 100.000"} app="netral" type="type-mono" onClick={() => addPaymentReceive(100000)}></AppButton>
+                    children={"+ 100.000"} app="neutral" type="type-mono" onClick={() => addPaymentReceive(100000)}></AppButton>
                 <AppButton
-                    children={"Uang Pas"} app="netral" type="type-mono" onClick={() => exactPayment()}></AppButton>
+                    children={"Uang Pas"} app="neutral" type="type-mono" onClick={() => exactPayment()}></AppButton>
             </div>
             <div className="padding micro"></div>
             <div className="row">
                 <AppButton
-                    children={"- 1.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-1000)}></AppButton>
+                    children={"- 1.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-1000)}></AppButton>
                 <AppButton
-                    children={"- 2.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-2000)}></AppButton>
+                    children={"- 2.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-2000)}></AppButton>
                 <AppButton
-                    children={"- 5.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-5000)}></AppButton>
+                    children={"- 5.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-5000)}></AppButton>
             </div>
             <div className="padding micro"></div>
             <div className="row">
                 <AppButton
-                    children={"- 10.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-10000)}></AppButton>
+                    children={"- 10.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-10000)}></AppButton>
                 <AppButton
-                    children={"- 20.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-20000)}></AppButton>
+                    children={"- 20.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-20000)}></AppButton>
                 <AppButton
-                    children={"- 50.000"} app="netral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-50000)}></AppButton>
+                    children={"- 50.000"} app="neutral" type="type-mono boxShadow" onClick={() => addPaymentReceive(-50000)}></AppButton>
             </div>
             <div className="padding micro"></div>
             <div className="row">
                 <AppButton
-                    children={"- 100.000"} app="netral" type="type-mono" onClick={() => addPaymentReceive(-100000)}></AppButton>
+                    children={"- 100.000"} app="neutral" type="type-mono" onClick={() => addPaymentReceive(-100000)}></AppButton>
             </div>
 
             <div className="padding small"></div>

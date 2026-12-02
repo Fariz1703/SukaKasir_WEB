@@ -8,7 +8,13 @@ type Props = {
     isGreen?: boolean;
 }
 
-function InfoWidget({ title, content, icon, amount, isGreen }: Props) {
+function InfoWidget({ 
+    title, 
+    content, 
+    icon, 
+    amount, 
+    isGreen 
+}: Props) {
     return (
         <div className="container info-widget">
             <div className="row info-widget">

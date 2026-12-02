@@ -1,13 +1,16 @@
 import "./TotalWidget.css"
 import { formatRupiah } from "../../../utils/FormatRupiah"
 
-interface TotalWidgetPromps{
-    totalItem:number
-    totalPrice:number
+interface TotalWidgetPromps {
+    totalItem: number
+    totalPrice: number
 }
 
-function TotalWidget({totalItem,totalPrice}:TotalWidgetPromps){
-    return(
+function TotalWidget({
+    totalItem,
+    totalPrice
+}: TotalWidgetPromps) {
+    return (
         <div className="background total-widget">
             <div className="row">
                 <div className="type-body">Total {totalItem} Item</div>

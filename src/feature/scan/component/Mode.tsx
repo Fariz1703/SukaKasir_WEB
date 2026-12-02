@@ -8,7 +8,10 @@ type Props = {
     onChange: (mode: ModeKey) => void;
 };
 
-function Mode({ value, onChange }: Props) {
+function Mode({ 
+    value, 
+    onChange 
+}: Props) {
 
     return (
         <div className="container mode">

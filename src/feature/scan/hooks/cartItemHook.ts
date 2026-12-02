@@ -58,10 +58,10 @@ export function useCart() {
         )
     }
 
-    const clear = () => setCart([])
+    const clearcart = () => setCart([])
 
     const totalItem = cart.reduce((sum, c) => sum+c.qty, 0)
     const totalPrice = cart.reduce((sum, c) => sum + c.qty * c.product.sell_price, 0)
 
-    return { cart, addItem, clear, plusItem, minusItem, deleteItem,totalItem, totalPrice ,paymentReceive,addPaymentReceive,changePayment,exactPayment}
+    return { cart, addItem, clearcart, plusItem, minusItem, deleteItem,totalItem, totalPrice ,paymentReceive,addPaymentReceive,changePayment,exactPayment}
 }

@@ -9,11 +9,14 @@ import DraftIcon from "../../../assets/DraftIcon.svg"
 import ClearIcon from "../../../assets/ClearIcon.svg"
 import Payment from "./PaymentWidget"
 import type { ModeKey, CartItemList, Product } from "../types"
+import  Spinner  from "../../../component/spinner"
 
 
 interface CheckOutWidgetProps {
+
     cartItemList: CartItemList
     mode: ModeKey
+    transactionLoading: boolean
     plusFunction: (product: Product) => void
     minusFunction: (product: Product) => void
     deleteFunction: (product: Product) => void
@@ -22,11 +25,30 @@ interface CheckOutWidgetProps {
     paymentReceive: number
     changePayment: (number: number) => number
     addPaymentReceive: (number: number) => void
-    exactPayment:()=>void
+    exactPayment: () => void
+    checkoutHandle: () => Promise<void>
+    
 
 }
 
-function CheckOutWidget({ cartItemList, mode, plusFunction, minusFunction, deleteFunction, totalItem, totalPrice, paymentReceive, changePayment,exactPayment,addPaymentReceive }: CheckOutWidgetProps) {
+function CheckOutWidget({
+    cartItemList,
+    mode,
+    plusFunction,
+    minusFunction,
+    deleteFunction,
+    totalItem,
+    totalPrice,
+    paymentReceive,
+    changePayment,
+    exactPayment,
+    addPaymentReceive,
+    checkoutHandle,
+    transactionLoading,
+}: CheckOutWidgetProps) {
+
+
+
     return (
         <div className="container pos box-shadow">
             {mode === "sales" ? <>
@@ -80,13 +102,14 @@ function CheckOutWidget({ cartItemList, mode, plusFunction, minusFunction, delet
             ></Payment></> : <></>}
             <div className="padding small"></div>
             <AppButton
-                children={
-                    <div className="row">
+                disable={transactionLoading}
+                children={transactionLoading ?
+                    <Spinner></Spinner> : <div className="row">
                         <img src={SaveIcon} alt="" />
                         <div>Simpan</div>
                     </div>
                 }
-                onClick={() => console.log("Tombol diklik")}>
+                onClick={checkoutHandle}>
             </AppButton>
             <div className="padding small"></div>
             <div className="row" style={{ alignItems: "space-between", width: "100%" }}>

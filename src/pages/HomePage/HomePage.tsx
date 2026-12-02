@@ -1,26 +1,26 @@
-import Header from "../component/Header";
-import InfoWidget from "../feature/home/component/InfoWidget";
-import HistoryTransaction from "../feature/home/component/HistoryTransaction";
-import SellingGraph from "../feature/home/component/SellingGraph";
+import Header from "../../component/Header";
+import InfoWidget from "../../feature/home/component/InfoWidget";
+import HistoryTransaction from "../../feature/home/component/HistoryTransaction";
+import SellingGraph from "../../feature/home/component/SellingGraph";
 
 
 
 
-import TotelSellingIcon from "../assets/TotalSellingIcon.svg";
-import TotalIncomingGoodsIcon from "../assets/TotalIncomingGoodsIcon.svg";
-import StockDangerIcon from "../assets/StockDangerIcon.svg";
-import SalesProfitIcon from "../assets/SalesProfit.svg";
+import TotelSellingIcon from "../../assets/TotalSellingIcon.svg";
+import TotalIncomingGoodsIcon from "../../assets/TotalIncomingGoodsIcon.svg";
+import StockDangerIcon from "../../assets/StockDangerIcon.svg";
+import SalesProfitIcon from "../../assets/SalesProfit.svg";
 import "./HomePage.css";
 
-import type { Item } from "../feature/home/types";
-import type { Point } from "../feature/home/types";
+import type { Item } from "../../feature/home/types";
+import type { Point } from "../../feature/home/types";
 
 const items: Item[] = [
-    { id: "#TRX-20241024-064", time: "09:15", total_item: 3, payment_method: "Cash", total_price: 54000 },
-    { id: "#TRX-20241024-064", time: "09:42", total_item: 1, payment_method: "Cash", total_price: 18000 },
-    { id: "#TRX-20241024-064", time: "10:05", total_item: 5, payment_method: "Cash", total_price: 112500 },
-    { id: "#TRX-20241024-064", time: "10:30", total_item: 2, payment_method: "Cash", total_price: 36000 },
-    { id: "#TRX-20241024-064", time: "11:10", total_item: 4, payment_method: "Cash", total_price: 87000 },
+    { id: "#TRX-20241022-064", time: "09:15", total_item: 3, payment_method: "Cash", total_price: 54000 },
+    { id: "#TRX-20241025-064", time: "09:42", total_item: 1, payment_method: "Cash", total_price: 18000 },
+    { id: "#TRX-20241026-064", time: "10:05", total_item: 5, payment_method: "Cash", total_price: 112500 },
+    { id: "#TRX-20241027-064", time: "10:30", total_item: 2, payment_method: "Cash", total_price: 36000 },
+    { id: "#TRX-20241028-064", time: "11:10", total_item: 4, payment_method: "Cash", total_price: 87000 },
 ];
 
 const data: Point[] = [

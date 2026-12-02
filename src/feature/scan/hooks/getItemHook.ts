@@ -1,31 +1,23 @@
-// feature/scan/hooks/useProducts.ts
-import { useEffect, useState } from "react"
-import type { ProductList } from "../types"
+// hooks/getItemHook.ts
+import { useQuery, useQueryClient } from "@tanstack/react-query"
 import { getProducts } from "../services/getItemService"
 
 export function GetItem() {
-    const [products, setProducts] = useState<ProductList>([])
-    const [loading, setLoading] = useState(true)
-    const [error, setError] = useState<Error | null>(null)
+    const queryClient = useQueryClient()
 
-    useEffect(() => {
-        let cancelled = false
+    const { data, isLoading, error, refetch } = useQuery({
+        queryKey: ["products"],
+        queryFn: getProducts,
+        staleTime: 5 * 60_000,
+    })
 
-        getProducts()
-            .then((data) => {
-                if (!cancelled) setProducts(data)
-            })
-            .catch((e: Error) => {
-                if (!cancelled) setError(e)
-            })
-            .finally(() => {
-                if (!cancelled) setLoading(false)
-            })
-
-        return () => {
-            cancelled = true
-        }
-    }, [])
-
-    return { products, loading, error }
+    return {
+        products: data ?? [],
+        productLoading: isLoading,
+        productError: error as Error | null,
+        fetchProducts: async () => {
+            await refetch()
+        },
+        clearItem: () => queryClient.setQueryData(["products"], []),
+    }
 }

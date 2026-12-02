@@ -1,12 +1,18 @@
 @import "./tokens.css";
 @import "./typography.css";
 
+
+html, body, #root {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
 html {
   font-family: var(--font-sans);
 }
 
 body {
-  margin: 0;
   background-color: var(--color-background);
   font-size: var(--font-body-sans);
 }
@@ -121,4 +127,53 @@ p {
 
 .spacer {
   flex: 1;
+}
+
+input{
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+select{
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text-secondary);
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: var(--type-label-size);
+  font-weight: var(--font-semibold);
+  letter-spacing: var(--type-label-tracking);
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 0.75rem 1rem;
+  font-size: var(--type-body-size);
+}
+
+.table tbody tr:hover {
+  background-color: var(--color-surface-dim);
+}
+
+.table .right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.table .id {
+  font-weight: var(--font-semibold);
+  font-variant-numeric: tabular-nums;
 }

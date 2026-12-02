@@ -1,10 +1,15 @@
+button {
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
 .appButton {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
   padding: 0.5rem 1rem;
-  border: none;
   border-radius: 0.75rem;
   background-color: var(--color-primary);
   color: #fff;
@@ -12,57 +17,31 @@
   width: 100%;
 }
 
-.appButton:hover {
-  background-color: var(--color-primary-hover);
+.appButton--shrink { width: fit-content; }
+
+.appButton:hover  { background-color: var(--color-primary-hover); }
+.appButton:active { background-color: var(--color-primary-active); }
+
+.appButton:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
-.appButton:active {
-  background-color: var(--color-primary-activate);
-}
-
-.appButton--netral {
-  background-color:white;
-  color: var(--color-text-primary)
-}
-
-.appButton--netral:hover {
-  background-color: var(--color-primary);
-}
-
-.appButton--netral:active {
-  background-color: white;
-}
-
-.appButton--info {
-  background-color: var(--color-surface-subtle);
-  color: var(--color-text-secondary);
-}
-
-.appButton--info:hover {
-  background-color: var(--color-surface-subtle);
+.appButton:disabled {
   opacity: 0.5;
+  cursor: not-allowed;
 }
 
-.appButton--info:active {
-  background-color: var(--color-surface-subtle);
-}
+.appButton--neutral { background-color: white; color: var(--color-text-primary); }
+.appButton--neutral:hover { background-color: var(--color-primary); color: #fff; }
+.appButton--neutral:active { background-color: white; color: var(--color-text-primary); }
 
-.appButton--critical {
-  background-color: var(--color-critical-surface);
-  color: var(--color-critical);
-}
+.appButton--info { background-color: var(--color-surface-dim); color: var(--color-text-secondary); }
+.appButton--info:hover { background-color: var(--color-surface-subtle); }
+.appButton--info:active { background-color: var(--color-surface-subtle); }
 
+.appButton--critical { background-color: var(--color-critical-surface); color: var(--color-critical); }
 .appButton--critical:hover {
-  background-color: var(--color-critical-surface);
-  opacity: 0.5;
+  background-color: color-mix(in srgb, var(--color-critical-surface) 80%, var(--color-critical));
 }
-
-.appButton--critical:active {
-  background-color: var(--color-critical-surface);
-}
-
-button {
-  padding: 0;
-  border: none;
-  background: transparent;
-}
+.appButton--critical:active { background-color: var(--color-critical-surface); }

@@ -11,7 +11,9 @@ type Props = {
 };
 
 
-function SellingGraph({ data }: Props) {
+function SellingGraph({ 
+    data 
+}: Props) {
     return (
         <div className="container selling-graph">
             <div className="row">
