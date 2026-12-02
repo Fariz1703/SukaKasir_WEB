@@ -20,8 +20,8 @@ function ScanPage() {
     const [addProduct, setAddProduct] = useState(false);
     const [mode, setMode] = useState<ModeKey>("sales");
     const { products, productLoading, productError, fetchProducts, clearItem } = GetItem()
-    const { categories, categoryLoading, categoryError, fetchCategory, clearCategory } = GetCategory()
-    const { units, unitLoading, unitError, fetchunit, clearUnit } = GetUnit()
+    const { categories, categoryLoading } = GetCategory()
+    const { units, unitLoading} = GetUnit()
     const {
         totalItem,
         totalPrice,

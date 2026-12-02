@@ -6,7 +6,7 @@ import Spinner from '../../../../component/spinner';
 
 
 function Table() {
-    const { notes, noteLoading, fetchNote,setChosenote } = useNoteContext();
+    const { notes, noteLoading,setChosenote } = useNoteContext();
 
 
     return (

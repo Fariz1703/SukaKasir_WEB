@@ -5,7 +5,7 @@ import './receipt.css'
 
 
 function Receipt() {
-    const { notes, chooseNote,noteLoading, selected } = useNoteContext();
+    const { selected } = useNoteContext();
 
     if (!selected) return null;
     return (
