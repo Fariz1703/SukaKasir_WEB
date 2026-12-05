@@ -13,7 +13,7 @@ export function buildTransactionSellPayload({ cart_payload, total_payment }: pro
     CreateTransactionSellPayload {
     if (cart_payload.length === 0) throw new Error("Keranjang kosong")
     return {
-        transaction_type_id: 2,
+        transaction_type_id: 1,
         total_Payment: total_payment,
         items: cart_payload.map(({ product, qty }) => ({
             product_id: product.id,
