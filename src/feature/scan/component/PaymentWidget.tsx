@@ -73,7 +73,7 @@ function Payment({
             <div className="padding small"></div>
             <div className="type-body-sm">Nominal Diterima</div>
             <div className="type-body type-mono total-amount">
-                {paymentReceive}
+                {formatRupiah(changePayment(paymentReceive))}
             </div>
 
             <div className="padding small">

@@ -21,7 +21,7 @@ function ScanPage() {
     const [mode, setMode] = useState<ModeKey>("sales");
     const { products, productLoading, productError, fetchProducts, clearItem } = GetItem()
     const { categories, categoryLoading } = GetCategory()
-    const { units, unitLoading} = GetUnit()
+    const { units, unitLoading } = GetUnit()
     const {
         totalItem,
         totalPrice,
@@ -46,7 +46,7 @@ function ScanPage() {
         try {
             const payload = buildTransactionSellPayload({
                 cart_payload: cart,
-                total_payment: totalPrice,
+                total_payment: paymentReceive,
             })
             console.log(payload)
             await submit(payload)
