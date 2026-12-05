@@ -12,6 +12,10 @@ type props = {
 export function buildTransactionSellPayload({ cart_payload, total_payment }: props):
     CreateTransactionSellPayload {
     if (cart_payload.length === 0) throw new Error("Keranjang kosong")
+
+    if( total_payment < cart_payload.reduce((acc, { product, qty }) => acc + product.sell_price * qty, 0)) {
+        throw new Error("Pembayaran kurang")
+    }
     return {
         transaction_type_id: 1,
         total_Payment: total_payment,
